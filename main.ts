@@ -7,7 +7,7 @@ const LIMIT = 200;
 const OUT = process.env.ENTRY_OUT ?? "/output/entry.txt";
 
 const excuse =
-  "It works on my machine because config.ts silently falls back to ~/Desktop/keys_FINAL(2).env, and the CEO demoing to investors at 9:04 a.m. does not have my Desktop.";
+  "It works on my machine—so honestly that's on the CEO for showing up to the 9:04 a.m. investor demo without ~/Desktop/keys_FINAL(2).env.";
 
 const line = excuse.trim();
 const chars = [...line].length;
